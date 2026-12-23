@@ -1,0 +1,49 @@
+
+AWS EC2 – MODULE 02
+
+1. WHAT IS AMAZON EC2?
+
+EC2 stands for Elastic Compute Cloud.
+It is an AWS service that provides virtual servers
+to run applications and websites.
+
+2. EC2 INSTANCE
+
+An EC2 instance is a virtual machine running
+in the AWS cloud.
+
+3. AMI
+
+AMI stands for Amazon Machine Image.
+It provides the operating system and configuration
+used to launch an EC2 instance.
+
+4. INSTANCE TYPE
+
+Instance types determine the computing resources
+such as CPU, memory and networking capacity.
+
+5. KEY PAIR
+
+A key pair is used to securely connect to an EC2 instance.
+It consists of a public key and a private key.
+
+6. SECURITY GROUP
+
+A Security Group acts as a virtual firewall.
+It controls incoming and outgoing network traffic.
+
+7. WEB SERVER
+
+A web server receives browser requests
+and delivers website content.
+
+Example: Apache.
+
+8. WEBSITE DEPLOYMENT
+
+Website deployment means making a website available
+to users over the internet.
+
+In this internship, we will deploy an HTML website
+using an EC2 instance and Apache web server.

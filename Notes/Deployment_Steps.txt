@@ -1,0 +1,19 @@
+
+AWS EC2 WEBSITE DEPLOYMENT – MODULE 02
+
+STEP 1: Launch an EC2 instance.
+STEP 2: Select an Amazon Linux AMI.
+STEP 3: Select an eligible instance type.
+STEP 4: Create or select a key pair.
+STEP 5: Configure the Security Group.
+STEP 6: Allow HTTP traffic on port 80.
+STEP 7: Connect to the EC2 instance.
+STEP 8: Install the Apache web server.
+STEP 9: Start the Apache service.
+STEP 10: Upload the website HTML file.
+STEP 11: Open the EC2 public IP address in a browser.
+STEP 12: Verify that the website is working.
+
+IMPORTANT:
+These steps are planned. The actual AWS deployment
+will be completed after AWS account access is activated.

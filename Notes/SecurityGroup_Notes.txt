@@ -1,0 +1,25 @@
+
+AWS SECURITY GROUP – MODULE 02
+
+1. WHAT IS A SECURITY GROUP?
+A Security Group acts as a virtual firewall for an EC2 instance.
+It controls incoming and outgoing network traffic.
+
+2. INBOUND RULES
+Inbound rules control traffic coming into an EC2 instance.
+Example: HTTP port 80 allows website traffic.
+
+3. OUTBOUND RULES
+Outbound rules control traffic leaving an EC2 instance.
+
+4. COMMON PORTS
+SSH – Port 22 – Secure remote connection.
+HTTP – Port 80 – Website traffic.
+HTTPS – Port 443 – Secure website traffic.
+
+5. WHY ARE SECURITY GROUPS IMPORTANT?
+They protect EC2 instances by allowing only required network traffic.
+
+6. SECURITY BEST PRACTICE
+Allow only necessary ports.
+Restrict SSH access to trusted IP addresses whenever possible.

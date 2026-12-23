@@ -1,0 +1,50 @@
+
+AWS IAM & EC2 – MODULE 02
+
+1. WHAT IS AWS IAM?
+
+IAM stands for Identity and Access Management.
+It is an AWS service used to securely manage access
+to AWS resources.
+
+2. IAM USER
+
+An IAM user represents an individual identity.
+It can be given permissions to access AWS services.
+
+Example: An employee who needs to access AWS.
+
+3. IAM GROUP
+
+An IAM group is a collection of IAM users.
+Permissions can be assigned to a group.
+
+Example: A group containing all developers.
+
+4. IAM POLICY
+
+An IAM policy is a document that defines permissions.
+It specifies which actions are allowed or denied.
+
+Example: Allow a user to view EC2 instances.
+
+5. IAM ROLE
+
+An IAM role provides temporary permissions
+to a trusted user or AWS service.
+
+Example: An EC2 instance accessing an S3 bucket.
+
+6. PRINCIPLE OF LEAST PRIVILEGE
+
+It means giving users only the permissions
+they need to complete their tasks.
+
+Example:
+An employee who only needs to view EC2 instances
+should not receive administrator permissions.
+
+7. AWS SECURITY
+
+AWS security involves protecting resources,
+controlling access and preventing unauthorized actions.
