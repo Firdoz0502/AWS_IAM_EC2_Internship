@@ -54,7 +54,7 @@ Successfully deployed a live website using Amazon EC2 and Apache HTTP Server.
 - IAM Group: Developers
 
 ### Live Website
-http://15.207.89.33
+http://15.207.89.33 (EC2_Live_Website.png)
 
 ### Project Outcome
 Successfully launched an EC2 instance, installed Apache, created an HTML homepage, and hosted a publicly accessible website.
