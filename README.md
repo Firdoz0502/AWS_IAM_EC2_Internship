@@ -38,3 +38,23 @@ A simple HTML website created for deployment on an Amazon EC2 instance using the
 - HTML
 - CSS
 - Apache Web Server
+
+---
+
+## AWS EC2 Website Deployment
+
+Successfully deployed a live website using Amazon EC2 and Apache HTTP Server.
+
+### Configuration
+- Operating System: Amazon Linux 2023
+- Instance Type: t3.micro
+- Region: Asia Pacific (Mumbai)
+- Web Server: Apache HTTP Server
+- IAM User: developer1
+- IAM Group: Developers
+
+### Live Website
+http://15.207.89.33
+
+### Project Outcome
+Successfully launched an EC2 instance, installed Apache, created an HTML homepage, and hosted a publicly accessible website.
